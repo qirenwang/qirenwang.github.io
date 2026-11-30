@@ -14,7 +14,7 @@ I am actively seeking full-time opportunities — feel free to connect with me :
 {: .about-callout}
 
 ## Research
-My current research interests include **Autonomous Driving, Physical Intelligence, Machine Learning, VLMs/LLMs, Vision-Language-Action Models (VLAs), and Federated Learning**.
+My current research interests include **Autonomous Driving, Physical Intelligence, Machine Learning, VLMs/LLMs, and Vision-Language-Action Models (VLAs)**.
 
 - **Autonomous Driving**: Enhance safety of autonomous driving systems under challenging scenarios. Design and develop ML/DL models to tackle critial issues in perception and motion prediction tasks.
 - **VLM/VLA**: Explore vision-language models (VLMs) and vision-language-action models (VLAs) for autonomous driving, with a focus on enabling vehicles to adaptively reason about the physical world across diverse scenarios. This work aims to improve scene understanding and context-aware behavior by integrating multimodal reasoning into autonomous driving systems.
